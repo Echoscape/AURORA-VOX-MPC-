@@ -1,0 +1,21 @@
+# Aurora Vox - exact Waves preset value map
+#
+# Aurora Vox already reads the main OVox, Vocal Bender and Waves Harmony values and their note
+# tables (see the README). Lines in this file add or correct values on top of that.
+#
+# Format, one per line, under a [plug-in name] section (matched against the preset's PluginName):
+#   <value index> <scale> <offset> <Aurora Vox parameter name>
+# The parameter gets  value * scale + offset  (clamped to its range).
+#
+# Example - map OVox's input gain (value 1, dB) onto Aurora Vox's Output:
+#   [OVox]
+#   1 1 0 Output
+#
+# tools/xps_inspect.py (in the project) lists every value of a set of .xps files side by side,
+# which is how to find the right index numbers.
+
+[OVox]
+
+[Vocal Bender]
+
+[Waves Harmony]

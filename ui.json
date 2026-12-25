@@ -1,0 +1,34 @@
+{
+  "kit": { "theme": "violet", "accent": "ffffb7e6" },
+  "qlinkGroups": "rows",
+  "pages": [
+    { "name": "VOX A", "controls": [
+      { "param": "A On", "widget": "switch" }, { "param": "A Carrier", "widget": "knob", "overlay": "menu" }, { "param": "A Harmony", "widget": "knob", "overlay": "menu" }, { "param": "A Voices", "widget": "knob" },
+      { "param": "A Tune", "widget": "knob" }, { "param": "A Fine", "widget": "knob" }, { "param": "A Formant", "widget": "knob" }, { "param": "A Spread", "widget": "knob" },
+      { "param": "A Shape", "widget": "knob" }, { "param": "A Unison", "widget": "knob" }, { "param": "A Detune", "widget": "knob" }, { "param": "A Noise", "widget": "knob" },
+      { "param": "A Vocode", "widget": "fader" }, { "param": "A Focus", "widget": "knob" }, { "param": "A Speed", "widget": "knob" }, { "param": "A Glide", "widget": "knob" } ] },
+    { "name": "VOX B", "controls": [
+      { "param": "B On", "widget": "switch" }, { "param": "B Carrier", "widget": "knob", "overlay": "menu" }, { "param": "B Harmony", "widget": "knob", "overlay": "menu" }, { "param": "B Voices", "widget": "knob" },
+      { "param": "B Tune", "widget": "knob" }, { "param": "B Fine", "widget": "knob" }, { "param": "B Formant", "widget": "knob" }, { "param": "B Spread", "widget": "knob" },
+      { "param": "B Shape", "widget": "knob" }, { "param": "B Unison", "widget": "knob" }, { "param": "B Detune", "widget": "knob" }, { "param": "B Noise", "widget": "knob" },
+      { "param": "B Vocode", "widget": "fader" }, { "param": "B Focus", "widget": "knob" }, { "param": "B Speed", "widget": "knob" }, { "param": "B Glide", "widget": "knob" } ] },
+    { "name": "MIX", "controls": [
+      { "param": "Voice Level", "widget": "fader" }, { "param": "A Level", "widget": "fader" }, { "param": "B Level", "widget": "fader" }, { "param": "Sibilance", "widget": "knob" },
+      { "param": "A Pan", "widget": "knob" }, { "param": "B Pan", "widget": "knob" }, { "param": "Blend X", "widget": "knob" }, { "param": "Formant Y", "widget": "knob" },
+      { "param": "Tone", "widget": "knob" }, { "param": "Mix", "widget": "fader" }, { "param": "Output", "widget": "fader" }, { "param": "Limiter", "widget": "switch" } ] },
+    { "name": "FX", "controls": [
+      { "param": "FX Amount", "widget": "fader" }, { "param": "Drive", "widget": "knob" }, { "param": "Chorus", "widget": "knob" }, { "param": "Tone", "widget": "knob" },
+      { "param": "Delay", "widget": "knob" }, { "param": "Delay Time", "widget": "knob", "overlay": "menu" }, { "param": "Delay Feedback", "widget": "knob" }, { "widget": "text", "text": "ECHOSCAPE" },
+      { "param": "Reverb", "widget": "knob" }, { "param": "Reverb Size", "widget": "knob" } ] },
+    { "name": "KEY", "controls": [
+      { "param": "Key", "widget": "knob", "overlay": "menu" }, { "param": "Scale", "widget": "knob", "overlay": "menu" }, { "param": "Note Source", "widget": "knob", "overlay": "menu" }, { "param": "Drone Note", "widget": "knob" },
+      { "param": "Correction", "widget": "knob", "overlay": "menu" }, { "param": "Correct Speed", "widget": "knob" }, { "param": "Gate", "widget": "knob" }, { "widget": "text", "text": "AURORA VOX" },
+      { "param": "Bank", "widget": "knob" }, { "param": "Preset", "widget": "knob" } ] },
+    { "name": "MOD", "controls": [
+      { "param": "Seq Step 1", "widget": "knob" }, { "param": "Seq Step 2", "widget": "knob" }, { "param": "Seq Step 3", "widget": "knob" }, { "param": "Seq Step 4", "widget": "knob" },
+      { "param": "Seq Step 5", "widget": "knob" }, { "param": "Seq Step 6", "widget": "knob" }, { "param": "Seq Step 7", "widget": "knob" }, { "param": "Seq Step 8", "widget": "knob" },
+      { "param": "Seq Rate", "widget": "knob", "overlay": "menu" }, { "param": "Seq Length", "widget": "knob" }, { "param": "Seq Glide", "widget": "knob" }, { "param": "Mod Amount", "widget": "fader" },
+      { "param": "LFO 1 Rate", "widget": "knob", "overlay": "menu" }, { "param": "LFO 1 Shape", "widget": "knob", "overlay": "menu" }, { "param": "LFO 2 Rate", "widget": "knob", "overlay": "menu" }, { "param": "LFO 2 Shape", "widget": "knob", "overlay": "menu" } ] }
+  ],
+  "style": { "background": "ff0c0a20", "text": "fff6f1ff", "muted": "ffb9a8e0" }
+}

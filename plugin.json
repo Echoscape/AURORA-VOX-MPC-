@@ -1,0 +1,28 @@
+{
+  "name": "Aurora Vox",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EAvx",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/aurora-vox-arm32.so",
+  "file64": "VST/aurora-vox-arm64.so",
+  "description": "Aurora Vox: vocal resynthesis effect with a 16-band vocoder, pitch-tracking carrier synth, key-aware harmonies and voice correction, a BLEND page of six LFO / step / time-ramp modulation dials, and a spectral-line UI. Reads Waves OVox and Vocal Bender .xps presets.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT",
+  "shortName": "AuroraVox",
+  "knobs": [
+    { "parameter": 3, "label": "Preset" },
+    { "parameter": 11, "label": "Blend" },
+    { "parameter": 12, "label": "Formant" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Key" },
+    { "parameter": 5, "label": "Scale" },
+    { "parameter": 0, "label": "Mix" }
+  ]
+}
